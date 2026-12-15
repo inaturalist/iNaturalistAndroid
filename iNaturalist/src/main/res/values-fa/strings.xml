@@ -663,7 +663,7 @@
     <!-- Value for when the value of the attribute cannot be determined -->
     <string name="annotation_value_cannot_be_determined">نمی توان تعیین کرد</string>
     <!-- "Evidence of Presence" value when the observation depicts the organism itself and not some kind of sign the organism left behind -->
-    <string name="annotation_value_organism">سازواره</string>
+    <string name="annotation_value_organism">جاندار</string>
     <!-- "Evidence of Presence" value when for bird feathers -->
     <string name="annotation_value_feather">پَر</string>
     <!-- "Evidence of Presence" value when for fecal remains -->
@@ -691,7 +691,7 @@
     <!-- "Leaves" value when there are no living leaves -->
     <string name="annotation_value_no_live_leaves">بدون برگ های زنده</string>
     <!-- "Established" value when the organism is not established, e.g. an escaped pet. See https://www.inaturalist.org/blog/91460-piloting-an-establishment-annotation-with-amphibians-and-reptiles -->
-    <string name="annotation_value_not_established">تشکیل نیافته</string>
+    <string name="annotation_value_not_established">غیربومی استقرارنیافته</string>
     <!-- Text for a label for a list of projects the viewer has joined -->
     <string name="joined_projects_all_caps">پیوست</string>
     <string name="nearby_projects_all_caps">در نزدیکی</string>
@@ -726,9 +726,9 @@
     <string name="has_id_supported_by_two_or_more">دارای شناسه پشتیبانی شده توسط دو یا چند نفر</string>
     <string name="date_is_accurate">تاریخ دقیق است</string>
     <string name="location_is_accurate">مکان دقیق است</string>
-    <string name="organism_is_wild">سازواره وحشی است</string>
-    <string name="evidence_of_organism">شواهد موجودات زنده</string>
-    <string name="recent_evidence_of_an_organism">شواهد اخیر از یک سازواره</string>
+    <string name="organism_is_wild">جاندار وحشی است</string>
+    <string name="evidence_of_organism">شواهد وجود جاندار</string>
+    <string name="recent_evidence_of_an_organism">شواهد اخیر از یک جاندار</string>
     <string name="community_id_at_species_level_or_lower">شناسه جامعه در سطح گونه یا کمتر</string>
     <string name="based_on_evidence_can_community_id_be_confirmed">بر اساس شواهد، آیا هنوز هم می توان شناسه انجمن را تأیید یا بهبود بخشید؟</string>
     <string name="no_as_good_as_it_can_be">نه، آنقدر که می تواند خوب است</string>
@@ -856,7 +856,7 @@
     </plurals>
     <string name="future_observed_on_date_error">Your observation was created (and submitted) on %1$s, but you\'re trying to set an observation date that is later than that: %2$s</string>
     <string name="no_more_photos_allowed">مشاهدات فقط می توانند %1$d عکس داشته باشند.  برای افزودن موارد بیشتر، باید تعدادی را حذف کنید.</string>
-    <string name="warning_multiple_photos">اگر عکس‌هایی از انواع مختلف موجودات زنده به این مشاهده اضافه می‌کنید، یا همان نوع موجود در مکان‌ها یا زمان‌های مختلف، باید آن عکس‌ها را حذف کرده و به‌عنوان مشاهدات جداگانه اضافه کنید.  یک مشاهده فقط می تواند %1$d عکس داشته باشد.</string>
+    <string name="warning_multiple_photos">اگر عکس‌هایی از انواع مختلف جاندار به این مشاهده اضافه می‌کنید، یا همان نوع موجود در مکان‌ها یا زمان‌های مختلف، باید آن عکس‌ها را حذف کرده و به‌عنوان مشاهدات جداگانه اضافه کنید.  یک مشاهده فقط می تواند %1$d عکس داشته باشد.</string>
     <string name="choosing_specific_language_warning">انتخاب یک زبان خاص برای حساب کاربری شما نیاز به اتصال اینترنت دارد</string>
     <string name="running_in_background_notfication">در حال اجرا در پس زمینه تا بتوانیم بدون وقفه اجرا کنیم</string>
     <string name="opt_out_of_community_taxon">از انجمن تاکسون انصراف دهید</string>
@@ -869,7 +869,7 @@
     <!-- Dialog title when displaying a message that an action is not permitted -->
     <string name="forbidden">ممنوع</string>
     <!-- Message displayed when the user tries to share media with the iNat app from another app that from which iNat does not accept media -->
-    <string name="app_you_shared_blocked">برنامه‌ای که از آن به اشتراک گذاشته‌اید، عکس‌هایی را ایجاد می‌کند که برای مشاهده مناسب نیستند، زیرا نشان‌دهنده تجربه شما با ارگانیسم دیگری نیستند، زیرا حاوی نام تجاری یا محتوای تجاری نامناسب هستند، یا به این دلیل که شرایط خدمات ما را به روش‌های دیگر نقض می‌کنند.</string>
+    <string name="app_you_shared_blocked">برنامه‌ای که از آن به اشتراک گذاشته‌اید، عکس‌هایی را ایجاد می‌کند که برای مشاهده مناسب نیستند، زیرا نشان‌دهنده تجربه شما با جاندار دیگری نیستند، زیرا حاوی نام تجاری یا محتوای تجاری نامناسب هستند، یا به این دلیل که شرایط خدمات ما را به روش‌های دیگر نقض می‌کنند.</string>
     <!-- Description of a UI element for screen readers -->
     <string name="list_observation_checkbox_description">چک باکس برای انتخاب مشاهده در حالت انتخاب چندگانه</string>
     <!-- Description of a UI element for screen readers -->

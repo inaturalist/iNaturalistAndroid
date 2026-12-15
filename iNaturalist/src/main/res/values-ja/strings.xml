@@ -85,9 +85,9 @@
     <string name="about_this_app">このプロジェクトについて</string>
     <string name="about_taxon_short">このプロジェクトについて</string>
     <!-- Noun describing the ability to obscure or hide the coordinates of an observation. Should be a short noun or noun-phrase suitable for use on a button or popup header -->
-    <string name="geoprivacy">位置情報プライバシー</string>
+    <string name="geoprivacy">位置情報の公開設定</string>
     <!-- Generally used when we need to display both the label and the value on one line. Specifically used in the toolbar at the top of the location chooser -->
-    <string name="geoprivacy_with_value">位置情報プライバシー: %1$s</string>
+    <string name="geoprivacy_with_value">位置情報の公開設定：%1$s</string>
     <string name="delete_confirmation">本当にこの観察記録を削除してもよろしいですか？</string>
     <!-- This refers to field guide-like content within the app, i.e. user-created lists of species that help other people identify organisms. It does not refer to tutorials or other instructional content. -->
     <string name="guides">ガイド</string>
@@ -137,44 +137,44 @@
     </string-array>
     <string-array name="geoprivacy_items">
         <item>オープン</item>
-        <item>不明瞭</item>
+        <item>マスキング</item>
         <item>プライベート</item>
     </string-array>
-    <string name="alert_sign_out">本当にサインアウトしてもよろしいですか？サインアウトするとこのデバイス上の全ての観察情報が削除されます。iNaturalist上にアップロードした観察情報には影響しません。</string>
+    <string name="alert_sign_out">ログアウトしますか？ログアウトすると、この端末に保存されたすべての観察記録が削除されます。iNaturalistにアップロード済みの観察記録には影響しません。</string>
     <string name="alert_unsupported_media_type">申し訳ありませんがGoogle Drive、Dropbox、等からの写真のアップロードは現在サポートしておりません。\n写真をローカルストレージにダウンロードし直して再試行してください。</string>
     <!-- Second person verb, used as a section title as in the "Explore" screen where you explore observations made by other people -->
-    <string name="explore">探す</string>
+    <string name="explore">探索</string>
     <string name="restricted_to_current_map_area">現在のマップ領域に制限</string>
     <string name="search">検索</string>
     <string name="details">詳細</string>
     <string name="observation_photos">観察記録の写真</string>
-    <string name="no_observations_found">観測記録が見つかりません</string>
+    <string name="no_observations_found">観察記録が見つかりません</string>
     <string name="license_none">著作権を全て留保する</string>
     <string name="sources_and_attribution">ソースと帰属</string>
     <string name="photos"><![CDATA[<b>写真:</b> %1$s]]></string>
     <string name="text"><![CDATA[<b>本文:</b> %1$s]]></string>
     <!-- The dialog content asking the user to switch to another iNat network -->
     <string name="alert_message_use_inaturalist">iNaturalistの一般ネットワークです。この設定にしていただくと、このアプリはiNaturalistの世界ネットワークを使用します。</string>
-    <string name="alert_message_use_naturalista">NaturaListaはメキシコのiNaturalist Networkのメンバーです。 NaturaListaをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的に隠されているか私的な観測の真の座標にアクセスできます。 観測値が1000を超える場合は、実験的に所属を変更しないでください。 所属を変更しますか？</string>
-    <string name="alert_message_use_naturewatchnz">iNaturalist NZは、ニュージーランドのiNaturalist Networkのメンバーです。 iNaturalist NZをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的に隠されている、または私的な観測の真の座標にアクセスできます。 観測値が1000を超える場合は、実験的に所属を変更しないでください。 所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistcanada">iNaturalist Canadaは、カナダのiNaturalist Networkのメンバーです。 iNaturalist Canadaをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的に隠されているか私的な観測の真の座標にアクセスできます。 観測値が1000を超える場合は、実験的に所属を変更しないでください。 所属を変更しますか？</string>
-    <string name="alert_message_use_naturalistacolombia">NaturaListaはコロンビアのiNaturalist Networkのメンバーです。 NaturaListaを支援するローカルの機関らは、あなたのメールアドレスにアクセスでき、公または私的に隠されている観測地点の真の位置座標にアクセスできます。 観測数が1000を超える場合は、試しだとしても所属を変更しないでください。それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_biodiversity4all">Biodiversity4Allは、ポルトガルのiNaturalist Networkのメンバーです。 Biodiversity4Allを支援するローカルの機関らは、あなたのメールアドレスにアクセスでき、公または私的に隠されている観測地点の真の位置座標にアクセスできます。 観測数が1000を超える場合は、試しだとしても所属を変更しないでください。それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistpanama">iNaturalist Panamáは、パナマのiNaturalist Networkのメンバーです。 iNaturalist Panamáをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistecuador">iNaturalist Ecuadorは、エクアドルのiNaturalist Networkのメンバーです。 iNaturalist Ecuadorをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistaustralia">iNaturalist Australiaは、オーストラリアのiNaturalist Networkのメンバーです。 iNaturalist Australiaをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_argentinat">ArgentiNatは、アルゼンチンのiNaturalist Networkのメンバーです。 ArgentiNatをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistil">iNaturalist Israelは、イスラエルのiNaturalist Networkのメンバーです。 iNaturalist Israelをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistfi">iNaturalistフィンランドは、フィンランドのiNaturalistネットワークのメンバーです。 iNaturalistフィンランドをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的に隠されているか私的な観測の真の座標にアクセスできます。 観測値が1000を超える場合は、実験的に所属を変更しないでください。 所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistcl">iNaturalist Chileは、チリのiNaturalist Networkのメンバーです。 iNaturalist Chileをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistgr">iNaturalist Greeceは、ギリシャのiNaturalist Networkのメンバーです。 iNaturalist Greeceをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistlu">iNaturalist Luxembourgは、ルクセンブルグのiNaturalist Networkのメンバーです。 iNaturalist Luxembourgをサポートする地元の機関らは、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistuk">iNaturalist United Kingdomは、イギリスのiNaturalist Networkのメンバーです。 iNaturalist United Kingdomをサポートする地元の機関らは、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistcr">iNaturalist Costa Ricaは、コスタリカのiNaturalist Networkのメンバーです。 iNaturalist Costa Ricaをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistgt">iNaturalist Guatemalaは、グアテマラのiNaturalist Networkのメンバーです。 iNaturalist Guatemalaをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalistse">iNaturalist Swedenは、スウェーデンのiNaturalist Networkのメンバーです。 iNaturalist Swedenをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的または私的に隠されている観測地点の真の座標位置にアクセスできます。 観測数が1000を超える場合は、試しにでも所属を変更しないでください。 それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_naturalistauy">NaturaLista UruguayはウルグアイのiNaturalist Networkのメンバーです。 NaturaLista Uruguayを支援するローカルの機関らは、あなたのメールアドレスにアクセスでき、公または私的に隠されている観測地点の真の位置座標にアクセスできます。 観測数が1000を超える場合は、試しだとしても所属を変更しないでください。それでもあなたは所属を変更しますか？</string>
-    <string name="alert_message_use_inaturalisttw">iNaturalist Taiwanは、台湾のiNaturalistネットワークのメンバーです。 iNaturalist Taiwanをサポートする地元の機関は、あなたのメールアドレスにアクセスでき、公的に隠されているか私的な観測の真の座標にアクセスできます。 観測値が1000を超える場合は、実験的に所属を変更しないでください。 所属を変更しますか？</string>
+    <string name="alert_message_use_naturalista">NaturaListaは、メキシコのiNaturalistネットワーク加盟サイトです。NaturaListaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_naturewatchnz">iNaturalist NZは、ニュージーランドのiNaturalistネットワーク加盟サイトです。iNaturalist NZを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistcanada">iNaturalist Canadaは、カナダのiNaturalistネットワーク加盟サイトです。iNaturalist Canadaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_naturalistacolombia">Naturalistaは、コロンビアのiNaturalistネットワーク加盟サイトです。Naturalistaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_biodiversity4all">Biodiversity4Allは、ポルトガルのiNaturalistネットワーク加盟サイトです。Biodiversity4Allを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistpanama">iNaturalist Panamáは、パナマのiNaturalistネットワーク加盟サイトです。iNaturalist Panamáを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistecuador">iNaturalist Ecuadorは、エクアドルのiNaturalistネットワーク加盟サイトです。iNaturalist Ecuadorを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistaustralia">iNaturalist Australiaは、オーストラリアのiNaturalistネットワーク加盟サイトです。iNaturalist Australiaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_argentinat">ArgentiNatは、アルゼンチンのiNaturalistネットワーク加盟サイトです。ArgentiNatを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistil">iNaturalist Israelは、イスラエルのiNaturalistネットワーク加盟サイトです。iNaturalist Israelを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistfi">iNaturalist Finlandは、フィンランドのiNaturalistネットワーク加盟サイトです。iNaturalist Finlandを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistcl">iNaturalist Chileは、チリのiNaturalistネットワーク加盟サイトです。iNaturalist Chileを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistgr">iNaturalist Greeceは、ギリシャのiNaturalistネットワーク加盟サイトです。iNaturalist Greeceを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistlu">iNaturalist Luxembourgは、ルクセンブルクのiNaturalistネットワーク加盟サイトです。iNaturalist Luxembourgを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistuk">iNaturalist United Kingdomは、イギリスのiNaturalistネットワーク加盟サイトです。iNaturalist United Kingdomを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistcr">Naturalista Costa Ricaは、コスタリカのiNaturalistネットワーク加盟サイトです。Naturalista Costa Ricaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistgt">iNaturalist Guatemalaは、グアテマラのiNaturalistネットワーク加盟サイトです。iNaturalist Guatemalaを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalistse">iNaturalist Swedenは、スウェーデンのiNaturalistネットワーク加盟サイトです。iNaturalist Swedenを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_naturalistauy">Naturalista Uruguayは、ウルグアイのiNaturalistネットワーク加盟サイトです。Naturalista Uruguayを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
+    <string name="alert_message_use_inaturalisttw">iNaturalist Taiwanは、台湾のiNaturalistネットワーク加盟サイトです。iNaturalist Taiwanを支援する現地の機関は、あなたのメールアドレスと、位置情報がマスキングまたは非公開に設定された観察記録の実際の座標を閲覧できるようになります。観察記録が1000件を超える場合は、試しに所属先を変更しないでください。所属先を変更しますか？</string>
     <string name="editor">編集者</string>
     <string name="license">ライセンス</string>
     <string name="download_for_offline_use">オフラインでも使用できるようにダウンロードする</string>
@@ -246,19 +246,19 @@
     <string name="observation">観察記録</string>
     <string name="share">共有</string>
     <string name="unable_to_acquire_location">位置を取得できません</string>
-    <string name="casual_grade">一般用</string>
+    <string name="casual_grade">カジュアル</string>
     <string name="needs_id">要ID</string>
     <string name="research_grade">研究用</string>
     <string name="data_quality">データ品質</string>
     <string name="casual_grade_add_location"><![CDATA[ <b>場所</b>を追加して、この観察記録を"IDが必要"の状態に進めます。 ]]></string>
     <string name="casual_grade_add_date"><![CDATA[ <b>日付</b>を追加して、この観察記録を"IDが必要"の状態に進めます。 ]]></string>
     <string name="casual_grade_add_photo"><![CDATA[ <b>写真</b>を追加して、この観察記録を"IDが必要"の状態に進めます。 ]]></string>
-    <string name="casual_grade_captive"><![CDATA[ <b>飼育/栽培</b>のため、観察記録は一般用です。 ]]></string>
+    <string name="casual_grade_captive"><![CDATA[ <b>飼育／栽培</b>のため、観察記録はカジュアルです。 ]]></string>
     <string name="needs_id_more_ids"><![CDATA[ 観察記録が、「研究用」の状態になるには、コミュニティから<b>さらに同定</b>が必要です。 ]]></string>
     <plurals name="included_in_projects">
         <item quantity="other">%1$dプロジェクトに含まれています</item>
     </plurals>
-    <string name="geoprivacy_explanation"><![CDATA[ Geoprivacy は、あなたが観察をすることができる空間座標 (緯度と経度) の表示方法を制御する設定です。ここでのオプションは: <br/><b>オープン</b> - 分類群を侵害しない限り、だれでも座標を見ることができます。<br/><b>隠蔽</b> - 赤道面座標系を含む 0.2 × 0.2 度の領域内のランダム点として表示される公共測地座標系で、極に近づくにつれて減少する、赤道では不確実な約 22 x 22 km の正方形の領域ということになります。赤道面座標系は、あなたとあなたが観察記録を追加したプロジェクトのキュレーターにのみ表示されます。<br/><b>プライベート</b> - 座標は公図から完全に隠蔽されます。赤道面座標系は、あなたとあなたが観察記録を追加したプロジェクトのキュレーターにのみ表示されます。<br/><br/>個々のプロジェクトのキュレーターは Geoprivacy の設定に関係なく、常に座標を見ることができるため、誰が座標にアクセスするかについて不安がある場合は、参加しているプロジェクトのキュレーターを確認する必要があることにご注意ください。 ]]></string>
+    <string name="geoprivacy_explanation"><![CDATA[ 位置情報の公開設定は、観察記録の座標（緯度と経度）の表示方法を指定する設定です。次の選択肢があります。<br/><b>公開</b> - 分類群が脅威にさらされていない限り、誰でも座標を閲覧できます。 <br/><b>マスキング</b> - 公開する座標は実際の座標を含む0.2度×0.2度の範囲内から無作為に選ばれた地点として表示されます。赤道上では約22×22 kmの範囲に相当し、極に近づくほど範囲は小さくなります。実際の座標を閲覧できるのは、あなたと、観察記録を追加したプロジェクトのキュレーターだけです。 <br/><b>非公開</b> - 座標は公開地図から完全に隠され、実際の座標を閲覧できるのは、あなたと、観察記録を追加したプロジェクトのキュレーターだけです。 <br/><br/>個々のプロジェクトのキュレーターは位置情報の公開設定にかかわらず常に座標を閲覧できるため、誰が座標を閲覧できるかが気になる場合は、参加するプロジェクトのキュレーターを信頼できることを確認してください。 ]]></string>
     <string name="id_title">%1$s\'s ID • %2$s</string>
     <string name="comment_title">%1$s • %2$s</string>
     <string name="delete">削除</string>
@@ -268,7 +268,7 @@
     <string name="delete_comment_message">このコメントを削除してもよろしいですか?</string>
     <string name="suggest_id">IDを提供</string>
     <string name="update_comment">コメントを更新します。</string>
-    <string name="fave_this_observation">この観測記録をお気に入りに登録する</string>
+    <string name="fave_this_observation">この観察記録をお気に入りに登録する</string>
     <string name="faved">お気に入り登録済</string>
     <string name="be_the_first_to_fave_this_obs">最初にこの観察記録をお気に入りにする...</string>
     <string name="leave_a_comment">コメントを残すか、同定を提案してください...</string>
@@ -287,16 +287,16 @@
     <string name="photo"><![CDATA[写真: <b><a href="%1$s">%2$s</a></b>]]></string>
     <string name="photo_attr"><![CDATA[写真: <b>%1$s</b>]]></string>
     <string name="finding_current_location">現在地を取得しています…</string>
-    <string name="flag_as_captive">飼育/栽培としてフラグ</string>
-    <string name="observation_flagged_as_captive">観察記録は、飼育/栽培としてフラグが設定されました</string>
-    <string name="are_you_sure_you_want_to_flag_as_captive_no_close">この観察記録を飼育/栽培としてフラグを立ててよろしいですか?</string>
+    <string name="flag_as_captive">飼育／栽培としてフラグを付ける</string>
+    <string name="observation_flagged_as_captive">観察記録に飼育／栽培のフラグを付けました</string>
+    <string name="are_you_sure_you_want_to_flag_as_captive_no_close">この観察記録に飼育／栽培のフラグを付けますか？</string>
     <string name="do_you_agree_to_the_following">以下に同意しますか?</string>
     <string name="terms">利用規約</string>
     <string name="observation_rules">観察ルール</string>
     <string name="couldnt_load_project_details">プロジェクトの詳細を読み込みできませんでした: %1$s</string>
     <string name="no_people_found">人が見つかりません</string>
     <string name="rank">順位</string>
-    <string name="identifications">ID</string>
+    <string name="identifications">同定</string>
     <string name="no_news_found">ニュース項目はありません</string>
     <string name="news">ニュース</string>
     <string name="article">記事</string>
@@ -334,7 +334,7 @@
     <string name="resume">再開</string>
     <string name="cleaning_up">クリーンアップ中...</string>
     <string name="syncing">同期中...</string>
-    <string name="syncing_observation_fields">観察記録のフィールドを同期しています...</string>
+    <string name="syncing_observation_fields">カスタム項目を同期しています…</string>
     <string name="syncing_observations">観察記録を同期しています...</string>
     <string name="syncing_paused">同期を一時停止しました</string>
     <string name="upload">アップロード</string>
@@ -345,7 +345,7 @@
     <string name="your_identification">あなたの ID: %1$s</string>
     <string name="onboarding_species_name">あながた見たのものは、詳しくわからなければ「昆虫」や「鳥」だけで名前を付けることができますし、空白のままでもOKです。あなたが記録したものを他の人が同定することで助けるかもしれません！</string>
     <string name="upload_complete">アップロード完了!</string>
-    <string name="onboarding_upload_description">すぐに観察結果を確認して、コメントしてください。</string>
+    <string name="onboarding_upload_description">後ほど、あなたの観察記録に追加された同定やコメントを確認してください。</string>
     <string name="importing_photos">写真をインポートしています...</string>
     <string name="multi_select_description">一枚の写真を長押しして、複数の写真をインポートします</string>
     <string name="preparing_photo">写真を準備しています...</string>
@@ -415,7 +415,7 @@
     <string name="conservation_status_critically_endangered">絶滅寸前</string>
     <string name="conservation_status_extinct_in_the_wild">野生絶滅</string>
     <string name="conservation_status_extinct">絶滅</string>
-    <string name="map_of_observations">観測の地図</string>
+    <string name="map_of_observations">観察記録の地図</string>
     <string name="taxonomy">分類</string>
     <string name="about_this_section">このセクションについて</string>
     <!-- Explanation of the taxonomy displayed on the taxon detail screen. -->
@@ -435,9 +435,9 @@
     <string name="suggest_species_description">写真のような視覚的類似性に基づき種を提案します。</string>
     <string name="visually_similar">視覚的に類似</string>
     <string name="visually_similar_seen_nearby">視覚的に類似 / 近くで見られた</string>
-    <string name="visually_similar_expected_nearby">視覚的に似ている／近隣で期待される</string>
+    <string name="visually_similar_expected_nearby">外見が似ている／近隣での出現予測あり</string>
     <string name="seen_nearby">近くで見られた</string>
-    <string name="expected_nearby">近隣で期待される</string>
+    <string name="expected_nearby">近隣での出現予測あり</string>
     <string name="enlarge">拡大する</string>
     <!-- Label for a button that shows children of the current taxon, e.g. species within a genus or families within an order -->
     <string name="view_children">子の表示</string>
@@ -550,7 +550,7 @@
     <string name="date_week">%d週間前</string>
     <string name="new_observation">新しい観察</string>
     <string name="inactive_taxon">アクティブでない分類群</string>
-    <string name="no_identifications_found">ここで他の人の観測情報にあなたが提案した同定・識別情報を追跡します。</string>
+    <string name="no_identifications_found">他の人の観察記録に提案した同定をここで確認できます。</string>
     <string name="no_species_found">こちらはあなたが観察した種のリストです。\n\n地球上には推定９百万種が存在します。世界に出て、観察しましょう！</string>
     <string name="make_an_observation">観察記録を作成</string>
     <string name="no_observations_found_new">観察記録とは、特定の時間や場所での個々の生物との遭遇の記録です。</string>
@@ -576,7 +576,7 @@
         Ken-ichi Ueda: ˌkɛˈniʧi weɪdɑ (http://ipa-reader.xyz/?text=%CB%8Ck%C9%9B%CB%88ni%CA%A7i%20we%C9%AAd%C9%91)
         Tony Iwane: ˈtoʊni ɪˈwɑneɪ (http://ipa-reader.xyz/?text=%CB%88to%CA%8Ani%20%C9%AA%CB%88w%C9%91ne%C9%AA)
     -->
-    <string name="inat_credits2"><![CDATA[iNaturalistは、コミュニティに参加する皆さんのおかげで成り立っています。ソフトウェアの構築、インターフェイスのデザイン、インフラストラクチャの保守、コミュニティのサポート、コラボレーションの促進は、Yaron Budowski、Amanda Bullington、Tony Iwane、Johannes Klein、Patrick Leary、Scott Loarie、Abhas Misraraj、Sylvain Morin、Carrie Seltzer、Alex Shepard、Angie Ta、およびKenichi Uedaが行いました。<br/><br/>カリフォルニア工科大学とコーネル工科大学は、写真から識別を提案するコンピュータービジョンシステムの開発を支援しました。コンピューター ビジョン研究を推進してくれた Grant Van Horn 氏、Serge Belongie 氏、Pietro Perona 氏に感謝します。詳細については、以下をご覧ください。 <a href="https://www.visipedia.org">visipedia.org</a> 追加支援を提供していただいた NVIDIA社にも重ねて感謝します。]]></string>
+    <string name="inat_credits2"><![CDATA[iNaturalistは、コミュニティに参加する一人ひとりのおかげで成り立っています。ソフトウェアの開発、インターフェイスの設計、インフラの維持、コミュニティの支援、連携の促進を担うのは、Yaron Budowski、Amanda Bullington、Tony Iwane、Johannes Klein、Patrick Leary、Scott Loarie、Abhas Misraraj、Sylvain Morin、Carrie Seltzer、Alex Shepard、Angie Ta、Ken-ichi Uedaです。<br/><br/>カリフォルニア工科大学とコーネル工科大学は、写真から同定候補を提示するコンピュータビジョンシステムの開発を支援しました。コンピュータビジョン研究を進めたGrant Van Horn、Serge Belongie、Pietro Peronaに感謝します。詳しくは<a href="https://www.visipedia.org">visipedia.org</a>をご覧ください。追加支援を提供したNVIDIAにも感謝します。]]></string>
     <string name="inat_credits_networks_pre"><![CDATA[国際iNaturalistネットワークは、関連するパートナー組織の支援により、以下の国でローカライズされた、完全に統合されたiNaturalistベースのウェブサイトをサポートしています。]]></string>
     <string name="inat_credits_post"><![CDATA[iNaturalistは、私たちが日々頼りにするソフトウェアを提供してくれたオープンソース開発者にも深く感謝しています。オープンソースの貢献についてはこのページをご覧ください。 <a href="https://github.com/inaturalist/iNaturalistAndroid">https://github.com/inaturalist/iNaturalistAndroid</a> <br/> crowdin.com コミュニティのボランティア、特にEduardo Martínez、Lin Cheng-Tao、KestrelLam、cgalindo、vilseskog、NCAA、ldacosta、radana、Mykola Pukhalskyi、danieleseglie、katunchikの翻訳支援に感謝しています。 <br/>IUCNカテゴリーIIの場所は、IUCNおよびUNEP-WCMC(2015)、世界保護地域データベース(WDPA)[オンライン]、[2014年11月]、ケンブリッジ、英国:UNEP-WCMCにより提供されています。次のURLをご覧ください。 <a href="http://www.protectedplanet.net">www.protectedplanet.net</a>]]></string>
     <string name="credits_title">クレジット</string>
@@ -587,7 +587,7 @@
     <string name="see_more_observations">観察記録をさらに表示</string>
     <string name="see_more_species">さらに種を表示</string>
     <string name="see_more_identifications">同定をさらに表示</string>
-    <string name="collection_and_umbrella_projects">コレクションと親プロジェクト</string>
+    <string name="collection_and_umbrella_projects">コレクションプロジェクトとアンブレラプロジェクト</string>
     <string name="description">説明</string>
     <string name="quantity">数量</string>
     <string name="agree2">賛成</string>
@@ -606,7 +606,7 @@
     <!-- Label for a button allowing users to state that they think an annotation is incorrect -->
     <string name="disagree">同意しない</string>
     <!-- Annotations are key/value pairs applied to observations with a controlled vocabulary -->
-    <string name="annotations">注釈</string>
+    <string name="annotations">補足データ</string>
     <!-- Used when filtering observations with annotations -->
     <string name="with_annotation">注釈付き</string>
     <!-- Attribute of an annotation. Synonymous with "Attribute" but slightly more explanatory for use in a popup header -->
@@ -616,7 +616,7 @@
     <!-- Phenological state of flowers on a plant -->
     <string name="annotation_name_flowers_and_fruits">花と実</string>
     <!-- Describes life stage at the time of observation, e.g. juvenile, adult -->
-    <string name="annotation_name_life_stage">ライフステージ</string>
+    <string name="annotation_name_life_stage">成長段階</string>
     <!-- Noun, describes sex of the organism -->
     <string name="annotation_name_sex">性別</string>
     <!-- Attribute that describes whether the organism is alive or dead -->
@@ -703,10 +703,10 @@
         <item quantity="other">%1$s 観察記録</item>
     </plurals>
     <string name="agree_all_caps">同意</string>
-    <string name="observations_all_caps">件の観察</string>
+    <string name="observations_all_caps">件の観察記録</string>
     <string name="species_all_caps">種</string>
     <string name="people_all_caps">ユーザ</string>
-    <string name="identifiers_all_caps">同定</string>
+    <string name="identifiers_all_caps">同定者</string>
     <string name="identifications_all_caps">件の同定</string>
     <string name="news_all_caps">ニュース</string>
     <string name="got_it_all_caps">了解</string>
@@ -714,7 +714,7 @@
     <string name="observers_all_caps">オブザーバー</string>
     <string name="observations_regular">観察記録</string>
     <string name="data_quality_assessment">データ品質評価</string>
-    <string name="research_grade_qualification">研究グレードの品質</string>
+    <string name="research_grade_qualification">研究用の判定条件</string>
     <string name="date_specified">指定日</string>
     <string name="location_specified">指定した位置</string>
     <string name="has_photos_or_sounds">写真または音声がある</string>
@@ -823,7 +823,7 @@
     <string name="third_party_data_sharing_notes1"><![CDATA[当社は、ソフトウェアの安定性を監視し、バグや問題を診断するために、さまざまなサードパーティ サービスを使用しています。これらの第三者には次のものが含まれます。<br/><ul><li>Google (<a href="https://analytics.google.com/">Googleアナリティクス</a>, <a href="https://firebase.google.com/products/crashlytics/"> Firebase Crashlytics </a>)</li><li><a href="https://newrelic.com/"> New Relic </a></li></ul>]]></string>
     <string name="third_party_data_sharing_notes2"><![CDATA[当社がこれらの第三者と共有する情報には、次のものが含まれます。<br/><ul><li> IPアドレス(都市レベルの解像度で位置情報を導き出し、さまざまなWebサイトやサービスでお客様を追跡するために使用できます。 <a href="https://support.google.com/analytics/answer/2763052">IP匿名化</a> Google アナリティクスと <a href="https://firebase.google.com/support/privacy"> Firebase Crashlytics </a> 私たちの知る限り、IPアドレスは記録されていません)</li><li>ブラウザーの詳細 (メーカー、モデル、バージョンなど)</li><li>クラッシュの原因となったコード行など、クラッシュの詳細</li><li>携帯電話のメーカーやモデルなどのデバイスの詳細</li></ul>]]></string>
     <string name="third_party_data_sharing_notes3"><![CDATA[<b>これらのサードパーティのサービスは、当社に多大な価値を提供します</b> 比較的少ないスタッフでiNaturalistの安定性と使いやすさを維持しています。モバイルデバイスでは、ソフトウェアが制御されていないデバイスで実行されているため、発生している問題について洞察を得る方法はほとんどありません。これらのサービスが提供するデータでそのような問題が発生するまで、そのような問題が発生していることに気づかない場合があります。 <b>この情報を共有することで、私たちはあなたとiNaturalistコミュニティ全体にサービスを提供することができます。</b>]]></string>
-    <string name="third_party_data_sharing_notes4"><![CDATA[このオプションは、これらの企業に明示的に送信する分析データとクラッシュデータにのみ適用されることに注意してください。すべてのiNaturalistサーバーはMicrosoftによって提供およびホストされ、すべてのiNaturalist画像はAmazonによってホストされ、ほとんどすべてのiNaturalistマップはGoogleによって提供されているため、iNaturalistで観測を見るたびに、これらの企業が提供するサービスに接続し、少なくともIPアドレスを公開しています(iPhoneアプリではAppleのマップを使用しています)。iNaturalistは、これらの企業が提供するサービスなしではおそらく存在しなかったでしょうし、iNatの使用中に共有するデータの量と種類を制限することはできますが、データの流れを完全に止めることはできません。]]></string>
+    <string name="third_party_data_sharing_notes4"><![CDATA[このオプションは、これらの企業に明示的に送信する分析データとクラッシュデータにのみ適用されます。iNaturalistのすべてのサーバーはMicrosoftが提供・運用し、すべての画像はAmazonがホスティングし、ほぼすべての地図はGoogleが提供しています。そのため、iNaturalistで観察記録を見るたびに、これらの企業のサービスに接続し、少なくともIPアドレスを共有することになります（iPhoneアプリではAppleの地図を使用しています）。これらの企業のサービスがなければ、iNaturalistはおそらく存在できなかったでしょう。iNaturalistの利用中に共有するデータの量や種類を制限することはできますが、データの共有を完全に止めることはできません。]]></string>
     <string name="common_names_place"><![CDATA[一般名の場所: <b>%1$s</b>]]></string>
     <string name="tap_to_prioritize_common_names">タップすると、特定の場所の一般名が優先されます。</string>
     <string name="search_places">場所を検索</string>
@@ -834,12 +834,12 @@
     </plurals>
     <string name="future_observed_on_date_error">あなたの観察記録は %1$sで作成され投稿されましたが、それより後の観察日を設定しようとしています： %2$s</string>
     <string name="no_more_photos_allowed">観察記録には %1$d 枚の写真しかありません。さらに追加するには写真の一部を削除する必要があります。</string>
-    <string name="warning_multiple_photos">この観測記録に異なる種類の生物の写真を追加する場合、または異なる場所や時間の同じ種類の生物の写真を追加する場合は、それらの写真を削除して、個別の観察記録として追加する必要があります。1つの観察記録は、 %1$d 枚の写真のみ保持可能です。</string>
+    <string name="warning_multiple_photos">この観察記録に別の種類の生物の写真、または同じ種類でも異なる場所や日時に撮影した写真を追加しようとしている場合は、それらの写真を取り除き、別々の観察記録として追加してください。1件の観察記録に添付できる写真は%1$d枚までです。</string>
     <string name="choosing_specific_language_warning">アカウントに特定の言語を選択するには、インターネット接続が必要です</string>
     <string name="running_in_background_notfication">バックグラウンドで実行するため、中断することなく実行できます</string>
     <string name="opt_out_of_community_taxon">コミュニティ分類群からオプトアウトする</string>
     <string name="opt_in_to_community_taxon">コミュニティ分類群にオプトインする</string>
-    <string name="opt_out_message">コミュニティ分類群（Community Taxon)からオプトアウトすると現在の識別からの分類に強制的に関連付けられます。この観測は追加されたすべての識別から派生した分類となりません。 あなたが十分な識別子に同意しない場合、あなたの観察はカジュアルになります。 IDが正しく、他のIDが正しくない場合にのみ、オプトアウトしてください。</string>
+    <string name="opt_out_message">コミュニティ分類群を使用しない設定にすると、この観察記録には、追加されたすべての同定から導かれる分類群ではなく、あなた自身の現在の同定の分類群が関連付けられます。十分な数の同定者があなたの同定に同意しない場合、観察記録はカジュアルになります。自分の同定が正しく、他の同定が誤っていると確信できる場合にのみ、この設定を使用してください。</string>
     <!-- Dialog title when notifying the user that the action they tried to perform requires them to grant location permission to the app -->
     <string name="permission_required">アクセス権が必要です</string>
     <!-- Message displayed when the user tries to perform an action that requires location permission -->
@@ -850,7 +850,7 @@
     <!-- Description of a UI element for screen readers -->
     <string name="list_observation_checkbox_description">複数選択モードで観察記録を選択するためのチェックボックス</string>
     <!-- Description of a UI element for screen readers -->
-    <string name="observation_list_item_iconic_pic_description">観察された分類群のサムネイル写真</string>
+    <string name="observation_list_item_iconic_pic_description">観察分類群のサムネイル写真</string>
     <!-- Description of a UI element for screen readers -->
     <string name="observation_list_item_obs_pic_description">観察記録用サムネイル写真</string>
     <string name="messages">メッセージ</string>
@@ -934,6 +934,9 @@
     <string name="equals_sign">=</string>
     <string name="include_suggestions_not_seen_nearby">近くで見られない候補を含める</string>
     <string name="only_view_nearby_suggestions">近くで見られる候補のみ表示</string>
+    <string name="research_grade_observations">研究用の観察記録</string>
+    <string name="taxon">分類群：</string>
+    <string name="place">場所：</string>
     <!-- Singular -->
     <!-- Singular -->
     <!-- Message shown when the user attempts to duplicate an observation but the app was unable to create a copy of the sound for some reason, e.g. the disk if full or the app lost the permission to write to disk -->
@@ -995,6 +998,7 @@
     <!-- Option for the "Default Observation Action" preference that performs the default action of showing a slide-up menu of options -->
     <string name="show_options">オプションを表示</string>
     <!-- Placeholder text for an observation field value -->
+    <string name="expand_annotation_to_agree_or_disagree">補足データを展開して賛成または反対する</string>
     <string name="expand_list">リストを展開</string>
     <string name="clear_text">テキストを消去</string>
     <string name="message_is_flagged">メッセージはフラグ済みです</string>
