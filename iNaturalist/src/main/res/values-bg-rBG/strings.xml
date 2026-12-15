@@ -67,6 +67,7 @@
     <!-- Verb, used as a label for actions like leaving a project -->
     <string name="leave">Напусни</string>
     <string name="join">Присъедини се</string>
+    <string name="no_check_list">Няма таксони във видовия списък!</string>
     <string name="failed_to_add_obs_to_project">Неуспешно добавяне на наблюдението „%1$s“ към проекта „%2$s“: %3$s</string>
     <string name="invalid_project_field">Моля, въведете допустима стойност за полето \'%1s\'</string>
     <!-- Title of interface used to add an observation to a project. This should be relatively short, not much more than a few characters longer than the English translation. -->
@@ -167,6 +168,14 @@
     <string name="alert_message_use_inaturalistil">iNaturalist Israel е член на Мрежата на iNaturalist в Израел. Местните институции, поддържащи iNaturalist Israel, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
     <string name="alert_message_use_inaturalistfi">iNaturalist Finland е член на Мрежата на iNaturalist във Финландия. Местните институции, поддържащи iNaturalist Finland, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
     <string name="alert_message_use_inaturalistcl">iNaturalist Finland е член на Мрежата на iNaturalist в Чили. Местните институции, поддържащи iNaturalist Finland, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistgr">iNaturalist Greece е член на Мрежата на iNaturalist в Гърция. Местните институции, поддържащи iNaturalist Greece, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistlu">iNaturalist Luxembourg е член на Мрежата на iNaturalist в Люксембург. Местните институции, поддържащи iNaturalist Luxembourg, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistuk">iNaturalist United Kingdom е член на Мрежата на iNaturalist във Великобритания. Местните институции, поддържащи iNaturalist United Kingdom, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistcr">iNaturalist Costa Rica е член на Мрежата на iNaturalist в Коста Рика. Местните институции, поддържащи iNaturalist Costa Rica, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistgt">iNaturalist Guatemala е член на Мрежата на iNaturalist в Гватемала. Местните институции, поддържащи iNaturalist Guatemala, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalistse">iNaturalist Sweden е член на Мрежата на iNaturalist в Швеция. Местните институции, поддържащи iNaturalist Sweden, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_naturalistauy">iNaturalist Uruguay е член на Мрежата на iNaturalist в Уругвай. Местните институции, поддържащи iNaturalist Uruguay, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
+    <string name="alert_message_use_inaturalisttw">iNaturalist Taiwan е член на Мрежата на iNaturalist в Тайван. Местните институции, поддържащи iNaturalist Taiwan, ще получат достъп до Вашия имейл адрес и до истинските координати на наблюдения, които са маскирани или поверителни. Моля, не променяйте експериментално членството си, ако имате повече от 1000 наблюдения. Искате ли да промените членството си?</string>
     <string name="editor">Редактор</string>
     <string name="license">Лиценз</string>
     <string name="download_for_offline_use">Изтегли за извънмрежов достъп</string>
@@ -418,6 +427,7 @@
     <string name="taxonomy">Таксономия</string>
     <string name="about_this_section">Относно тази секция</string>
     <!-- Explanation of the taxonomy displayed on the taxon detail screen. -->
+    <string name="taxonomy_info">Това са препратки към предците на този таксон. Подредени са от по-общи до по-конкретни. Използвайте тези препратки за да се придвижвате нагоре и надолу по Дървото на живота. Например, ако не познавате конкретния организъм, но знаете към коя група принадлежи, натиснете таксон от списъка, за да прочетете повече за него.</string>
     <string name="more_info_on_inat">Повече инфо на iNaturalist.org</string>
     <string name="view_suggestions">Вижте предложения</string>
     <string name="species_search">Търсене на видове</string>
@@ -433,7 +443,9 @@
     <string name="suggest_species_description">Предлагай видове въз основа на визуалното им сходство със снимките.</string>
     <string name="visually_similar">Визуално подобен</string>
     <string name="visually_similar_seen_nearby">Визуално подобен / Видян наблизо</string>
+    <string name="visually_similar_expected_nearby">Визуално подобен / Очакван наоколо</string>
     <string name="seen_nearby">Видяно наоколо</string>
+    <string name="expected_nearby">Очакван наоколо</string>
     <string name="enlarge">Увеличи</string>
     <!-- Label for a button that shows children of the current taxon, e.g. species within a genus or families within an order -->
     <string name="view_children">Виж подтаксони</string>
@@ -564,6 +576,7 @@
     <string name="change_password">Промени парола</string>
     <string name="search_projects_youve_joined">Претърсете проекти, в които членувате...</string>
     <string name="must_be_connected_to_load_more_obs">Нужна е връзка с Интернет за да се заредят още наблюдения.</string>
+    <string name="inat_about_title_new">iNaturalist е независима 501(c)(3) неправителствена организация, базирана в Съединените щати (EIN 92-1296468)</string>
     <!--
         Pronunciation of people's names (as approved by the people in question):
 
@@ -572,6 +585,7 @@
         Ken-ichi Ueda: ˌkɛˈniʧi weɪdɑ (http://ipa-reader.xyz/?text=%CB%8Ck%C9%9B%CB%88ni%CA%A7i%20we%C9%AAd%C9%91)
         Tony Iwane: ˈtoʊni ɪˈwɑneɪ (http://ipa-reader.xyz/?text=%CB%88to%CA%8Ani%20%C9%AA%CB%88w%C9%91ne%C9%AA)
     -->
+    <string name="inat_credits2"><![CDATA[iNaturalist съществува благодарение на всеки един участник в общността ни. Хората които създават софтуера, проектират интерфейсите, поддържат инфраструктурата и общността и съдействат за сътрудничества са Ярон Будовски, Аманда Булингтън, Тони Иуаней, Йоханес Клейн, Патрик Лири, Скот Лори, Абхас Мишрарадж, Силвейн Морин, Кари Селцер, Алекс Шепърд, Анджи Та и Кеничи Уейда.<br/><br/>CalTech и Cornell Tech помогнаха при разработката на компютърното зрение, което предлага разпознавания по снимки. Благодарим на Грант Ван Хорн, Сърдж Билонги и Пиетро Перона за изследванията им в областта на компютърното зрение. Повече информация можете да намерите на <a href="http://www.visipedia.org">visipedia.org</a>. Специални благодарности на NVIDIA за допълнителното съдействие.]]></string>
     <string name="inat_credits_networks_pre"><![CDATA[Международната Мрежа на iNaturalist поддържа локализирани, напълно интегрирани и базирани на iNaturalist уебсайтове в следните държави, благодарение на подкрепата на партньорски организации.]]></string>
     <string name="inat_credits_post"><![CDATA[iNaturalist изразява дълбока признателност и към разработчиците на софтуер с отворен код, създали толкова голяма част от софтуера, на който разчитаме ежедневно. Вижте <a href="https://github.com/inaturalist/iNaturalistAndroid">https://github.com/inaturalist/iNaturalistAndroid</a> за подробности относно техните приноси.<br/>
 Благодарни сме за помощта с превода на доброволците от crowdin.com общността, особено на Eduardo Martínez, Lin Cheng-Tao, KestrelLam, cgalindo, vilseskog, NCAA, ldacosta, radana, Mykola Pukhalskyi, danieleseglie и katunchik.<br/>
@@ -611,6 +625,7 @@
     <!-- Annotation value for when no annotation has been chosen -->
     <string name="none">Нищо</string>
     <!-- Phenological state of flowers on a plant -->
+    <string name="annotation_name_flowers_and_fruits">Цветове и плодове</string>
     <!-- Describes life stage at the time of observation, e.g. juvenile, adult -->
     <string name="annotation_name_life_stage">Жизнен стадий</string>
     <!-- Noun, describes sex of the organism -->
@@ -620,11 +635,17 @@
     <!-- Attribute that describes what kind of evidence of an organism's presence was recorded in this observation -->
     <string name="annotation_name_evidence_of_presence">Свидетелство за присъствие</string>
     <!-- Attribute that describes the phenological state of the leaves on a plant -->
+    <string name="annotation_name_leaves">Листа</string>
     <!-- Attribute that describes whether the observed organism is part of an established population or something more like a waif or escaped pet -->
+    <string name="annotation_name_established">Установен</string>
     <!-- Adjective, having open flowers -->
+    <string name="annotation_value_flowers">Цветове</string>
     <!-- Adjective, having fruit or seeds -->
+    <string name="annotation_value_fruits_or_seeds">Плодове или семена</string>
     <!-- Adjective, having unopened flowers -->
+    <string name="annotation_value_flower_buds">Цветни пъпки</string>
     <!-- Observation presents no evidence of flowering phenology -->
+    <string name="annotation_value_no_flowers_or_fruits">Няма цветове или плодове</string>
     <!-- Adjective describing the life stage where an individual can reproduce -->
     <string name="annotation_value_adult">Възрастен</string>
     <!-- Adjective describing the odonate life stage between nymph and adult -->
@@ -661,14 +682,23 @@
     <!-- "Evidence of Presence" value when for discarded reptile skins and arthropod exoskeletons -->
     <string name="annotation_value_molt">Съблекло</string>
     <!-- "Evidence of Presence" value when for something created by an animal, made with or excavated from other materials -->
+    <string name="annotation_value_construction">Конструкция</string>
     <!-- "Evidence of Presence" value when for deformed plant tissue outgrowth caused by a parasitic organism -->
+    <string name="annotation_value_gall">Гала</string>
     <!-- "Evidence of Presence" value when for hair that is no longer attached to the organism from which it originated -->
+    <string name="annotation_value_hair">Косми</string>
     <!-- "Evidence of Presence" value when for evidence of feeding between the dermal layers of a leaf -->
+    <string name="annotation_value_leafmine">Листна мина</string>
     <!-- "Leaves" value when for leaf buds that are opening -->
+    <string name="annotation_value_breaking_leaf_buds">Разпукнати листни пъпки</string>
     <!-- "Leaves" value when for green leaves -->
+    <string name="annotation_value_green_leaves">Зелени листа</string>
     <!-- "Leaves" value when for leaves with colors other than green, e.g. dying leaves in autumn -->
+    <string name="annotation_value_colored_leaves">Цветни листа</string>
     <!-- "Leaves" value when there are no living leaves -->
+    <string name="annotation_value_no_live_leaves">Без живи листа</string>
     <!-- "Established" value when the organism is not established, e.g. an escaped pet. See https://www.inaturalist.org/blog/91460-piloting-an-establishment-annotation-with-amphibians-and-reptiles -->
+    <string name="annotation_value_not_established">Неустановен</string>
     <!-- Text for a label for a list of projects the viewer has joined -->
     <string name="joined_projects_all_caps">ПРИСЪЕДИНЕНИ</string>
     <string name="nearby_projects_all_caps">НАБЛИЗО</string>
@@ -709,6 +739,7 @@
     <string name="community_id_at_species_level_or_lower">Консенсусно разпознаване до ниво вид или по-ниско</string>
     <string name="based_on_evidence_can_community_id_be_confirmed">Според предоставените свидетелства, може ли Консенсусното разпознаване да бъде потвърдено или подобрено?</string>
     <string name="no_as_good_as_it_can_be">Не, това е възможно най-доброто.</string>
+    <string name="evidence_related_to_single_subject">Свидетелство свързано с един-единствен организъм</string>
     <string name="seasonality">Сезонност</string>
     <string name="verifiable">Потвърдимо</string>
     <string name="no_annotation">Без анотация</string>
@@ -728,7 +759,13 @@
     <string name="network_credit_inaturalistfi"><![CDATA[Финландия: Finnish Museum of Natural History (LUOMUS) поддържа iNaturalist Finland (<a href="https://inaturalist.laji.fi/">inaturalist.laji.fi</a>)]]></string>
     <string name="network_credit_inaturalistcl"><![CDATA[Чили: Ministerio del Medio Ambiente поддържащо iNaturalist Chile (<a href="https://inaturalist.mma.gob.cl/">inaturalist.mma.gob.cl</a>)]]></string>
     <string name="network_credit_inaturalistgr"><![CDATA[Гърция: iSea поддържа iNaturalist Гърция (<a href="https://greece.inaturalist.org">greece.iNaturalist.org</a>)]]></string>
+    <string name="network_credit_inaturalistlu"><![CDATA[Люксембург: Националният музей по естествена история  на Люксембург (MnhnL) поддържа iNaturalist Люксембург (<a href="https://inaturalist.lu">inaturalist.lu</a>)]]></string>
     <string name="network_credit_inaturalistuk"><![CDATA[Великобритания: Сдружението на Националната мрежа за биоразнообразие поддържа iNaturalist Великобритания (<a href="https://uk.inaturalist.org">uk.inaturalist.org</a>)]]></string>
+    <string name="network_credit_inaturalistcr"><![CDATA[Коста Рика: Comisión Nacional para la Gestión de la Biodiversidad (CONAGEBIO) поддържа Naturalista Costa Rica (<a href="https://costarica.inaturalist.org">costarica.inaturalist.org</a>)]]></string>
+    <string name="network_credit_inaturalistgt"><![CDATA[Гватемала: Consejo Nacional de Áreas Protegidas (CONAP) поддържа iNaturalist Guatemala (<a href="https://guatemala.inaturalist.org">guatemala.inaturalist.org</a>)]]></string>
+    <string name="network_credit_inaturalistse"><![CDATA[Швеция: Шведския информационен център за видове SLU поддържа iNaturalist Sweden (<a href="https://www.inaturalist.se">www.inaturalist.se</a>)]]></string>
+    <string name="network_credit_naturalistauy"><![CDATA[Уругвай: JULANA и Biodiversidata поддържат Naturalista Uruguay (<a href="http://www.naturalista.uy/">www.naturalista.uy</a>)]]></string>
+    <string name="network_credit_inaturalisttw"><![CDATA[Тайван: Национален университет Чиайи и Тайвански изследователски институт по горско стопанство поддържат iNaturalist Taiwan (<a href="https://taiwan.inaturalist.org/">https://taiwan.inaturalist.org/</a>)]]></string>
     <string name="mark_all_as_viewed">Маркирай всичко като прегледано</string>
     <string name="content_hidden">Скрито съдържание</string>
     <string name="show_hidden_content">Покажи скритото съдържание</string>
@@ -959,6 +996,7 @@
     <!-- Long date formatting template. You must use *some* of the date formatting letters, and non-formatting Roman letters from A-z must be surrounded by single quotes. See https://developer.android.com/reference/java/text/SimpleDateFormat#date-and-time-patterns for formatting options -->
     <string name="date_long">d MMM yyyy</string>
     <!-- Obscured observations date formatting template (only month+year). Note that non-formatting letters should be surrounded by single quotes, and to include an actual single quote you need to double it, so "MMM ''yy" will render as "Oct '24", and "'Month:' MMM, ''yy" will render as "Month: Oct '24" Odd numbers of single quotes are not allowed. See https://developer.android.com/reference/java/text/SimpleDateFormat#date-and-time-patterns for formatting options -->
+    <string name="date_obscured">MMM \'\'yy</string>
     <!-- Long date with time formatting template. You must use *some* of the date formatting letters, and non-formatting Roman letters from A-z must be surrounded by single quotes. See https://developer.android.com/reference/java/text/SimpleDateFormat#date-and-time-patterns for formatting options -->
     <string name="date_long_with_time">d MMMM yyyy, k:mm</string>
     <string name="show_common_names">Показвай народните имена</string>
@@ -1102,6 +1140,10 @@
     <string name="observation_licenses_updated">Лицензите на наблюденията бяха обновени</string>
     <string name="photo_licenses_updated">Лицензите на снимките бяха обновени</string>
     <string name="sound_licenses_updated">Лицензите на звуците бяха обновени</string>
+    <string name="existing_observation_licenses_have_been_updated">Всички лицензи на наблюдения бяха променени на %1$s.</string>
+    <string name="existing_photo_licenses_have_been_updated">Всички лицензи на снимки бяха променени на %1$s.</string>
+    <string name="existing_sound_licenses_have_been_updated">Всички лицензи на звуци бяха променени на %1$s.</string>
+    <string name="default_licenses_description"><![CDATA[Лицензирайки своето съдържание, Вие давате законово право на всеки да го използва без да се допитва до Вас, стига да се придържа към условията на лиценза. Освен това, iNat включва Вашето съдържание лицензирано под Криейтив комънс в редовно обновявани архиви поддържани за партньорски организации интересуващи се от данните. Например, включваме записи лицензирани като Без авторски права (CC0), Признание (CC BY) и Признание-Некомерсиално (CC BY-NC) в архива който поддържаме за <a href="http://www.gbif.org/">Global Biodiversity Information Facility</a> (GBIF) - международна, междуправителствена организация, която обединява и разпространява информация за биоразнообразието от целия свят.]]></string>
     <string name="photo_license">Лиценз на снимка</string>
     <string name="sound_license">Лиценз за звук</string>
     <string name="edit_photo_license">Редактирай лиценза на снимката</string>
@@ -1121,18 +1163,22 @@
     <!-- License Descriptions -->
     <string name="license_description_cc0">Този лиценз прави творбата Ви обществено достояние и всеки ще може да я споделя, променя и използва, дори за комерсиални цели, без да иска разрешение и без да указва авторство. Това е най-свободният лиценз и способства за най-широка употреба и разпространение на творбите.</string>
     <string name="license_description_cc_by">Този лиценз позволява на други хора да разпространяват, променят, допълват и използват Вашата творба, включително за комерсиални цели, стига да посочат Вас като автор на оригинала.</string>
+    <string name="license_description_cc_by_nc">Този лиценз позволява на другите да променят и допълват Вашата творба, стига да я използват за некомерсиални цели и да посочат Вас като автор на оригинала, но не ги задължава да лицензират производните си творби под същия лиценз.</string>
     <string name="license_description_cc_by_nc_sa">Този лиценз позволява на други хора да разпространяват, променят, допълват и използват Вашата творба за некомерсиални цели, стига да посочат Вас като автор на оригинала и стига да лицензират своите производни творби под същия лиценз.</string>
     <string name="license_description_cc_by_nc_nd">Този лиценз е най-ограничаващият от основните шест, позволявайки на други хора единствено да изтеглят и споделят Вашите творби, стига да Ви посочат като автор, но им забранява да ги променят или да ги използват за комерсиални цели.</string>
     <string name="license_description_cc_by_nd">Този лиценз позволява на други хора да разпространяват и използват Вашата творба, включително за комерсиални цели, но без да я променят, стига да посочат Вас като автор.</string>
+    <string name="license_description_cc_by_sa">Този лиценз позволява на другите да променят и допълват Вашата творба дори за комерсиални цели, стига да посочат Вас като автор на оригинала и да използват същия лиценз за производните си творби. Този лиценз често се сравнява с „copyleft“ лицензите използвани от свободния софтуер с отворен код. Всички производни творби, базирани на Вашата, ще използват същия лиценз, така че производните творби ще могат също да се използват комерсиално. Това е лицензът, използван от Уикипедия, и е препоръчителен за материали, които биха имали полза от включването на съдържание от Уикипедия и други проекти със сходен лиценз.</string>
     <string name="license_description_no_license">Запазвате пълни права над своето съдържание, с изключение на правата предоставени на iNaturalist в нашите Условия за ползване.</string>
     <string name="invalid_photo">Този формат за снимки не се поддържа</string>
     <!-- Text attributing observers and identifiers alongside automated identification suggestions -->
+    <string name="suggestions_based_on">Предложения базирани на наблюдения и разпознавания от общността на iNaturalist, в това число %1$s, %2$s, %3$s и много други.</string>
     <!-- Preference to control what tapping on the action button does on My Observations -->
     <string name="default_observation_action">Действие по подразбиране за наблюдения</string>
     <!-- Option for the "Default Observation Action" preference that performs the default action of showing a slide-up menu of options -->
     <string name="show_options">Покажи опции</string>
     <!-- Placeholder text for an observation field value -->
     <string name="field_value">Стойност на поле</string>
+    <string name="expand_annotation_to_agree_or_disagree">Разгърнете анотацията за да я потвърдите или отречете</string>
     <string name="delete_attribute_value">Изтрий стойността на атрибута</string>
     <string name="open_menu_for_more_options">Отвори менюто за повече опции</string>
     <string name="change_user_profile_photo">Смени профилната снимка</string>
@@ -1162,9 +1208,13 @@
     <string name="play_pause_sound">Старт или пауза на звук</string>
     <string name="view_image">Виж изображението</string>
     <!-- Accessibility label in the Data Quality Assessment showing that the observation passes a specific assessment, usually represented visually with a green check mark and a thumbs-up icon -->
+    <string name="assessment_passes">Критерият е покрит</string>
     <!-- Accessibility label for a button in the Data Quality Assessment to vote in favor of a specific assessment -->
+    <string name="agree_assessment_passes">Съгласен съм, че критерият е покрит</string>
     <!-- Accessibility label in the Data Quality Assessment showing that the observation passes a specific assessment, usually represented visually with a red X and a thumbs-down icon -->
+    <string name="does_not_pass_assessment">Критерият не е покрит</string>
     <!-- Accessibility label for a button in the Data Quality Assessment to vote against a specific assessment -->
+    <string name="disagree_assessment_passes">Не съм съгласен, че критерият е покрит</string>
     <plurals name="delete_x_selected_observations">
         <item quantity="one">Изтрий %1$d избрано наблюдение</item>
         <item quantity="other">Изтрий %1$d избрани наблюдения</item>
@@ -1179,6 +1229,15 @@
     <string name="app_version_copied_to_clipboard">Верията на приложението е копирана в обменния буфер</string>
     <string name="authentication_failed">Неуспешно удостоверяване</string>
     <string name="please_try_again_soon">Моля, опитайте пак скоро.</string>
+    <string name="verify_your_email">Потвърдете Вашия имейл адрес</string>
+    <string name="after_you_change_your_password">След като промените паролата си, ще бъдете отписани и ще трябва да влезете наново с новата си парола. Ще бъдете отписани и от мобилните приложения на iNaturalist и всякакви други приложения или сайтове, които публикуват в iNaturalist от Ваше име. Затова се уверете, че сте качили всички чакащи наблюдения, преди да направите това. Всички наблюдения, които не са качени, ще бъдат изгубени.</string>
     <!-- Error message when a user tries to add upload a photo or a sound that is larger than the allowed 20 MB -->
+    <string name="couldnt_upload_file_too_large">Неуспешно качване на файл, защото е по-голям от допустимите 20 MB</string>
+    <string name="you_have_been_signed_out_please_sign_in_again">Бяхте отписани от системата. Моля, влезте наново.</string>
     <!-- Accessibility label for a button that closes an announcement -->
+    <string name="close_announcement">Затвори известието</string>
+    <string name="import_photos_from">Импортирай снимки от...</string>
+    <string name="cannot_find_default_camera">Не беше намерена камера по подразбиране, с която да се направят снимки – моля, свържете се с поддръжката</string>
+    <string name="please_click_link_to_confirm_email">Моля, щракнете върху препратката във Вашия имейл, за да потвърдите имейла си на iNaturalist.</string>
+    <string name="click_to_resend_confirmation_email">Щракнете тук, за да изпратите отново имейл за потвърждение.</string>
 </resources>
