@@ -95,6 +95,7 @@ class ObservationCursorAdapter extends SimpleCursorAdapter implements AbsListVie
     private boolean mMultiSelectionMode = false;
 
     private Long mLastAlertTime = null;
+    private final GetAdditionalObsReceiver mGetAdditionalObsReceiver;
 
     public interface OnLoadingMoreResultsListener {
         void onLoadingMoreResultsStart();
@@ -132,7 +133,7 @@ class ObservationCursorAdapter extends SimpleCursorAdapter implements AbsListVie
 
         getPhotoInfo(true);
 
-        GetAdditionalObsReceiver mGetAdditionalObsReceiver = new GetAdditionalObsReceiver();
+        mGetAdditionalObsReceiver = new GetAdditionalObsReceiver();
         IntentFilter filter = new IntentFilter();
         filter.addAction(INaturalistService.ACTION_GET_ADDITIONAL_OBS_RESULT);
         BaseFragmentActivity.safeRegisterReceiver(mGetAdditionalObsReceiver, filter, mContext);
@@ -248,8 +249,9 @@ class ObservationCursorAdapter extends SimpleCursorAdapter implements AbsListVie
     }
 
     public void close() {
-        Cursor c = getCursor();
-        if (c != null) {
+        BaseFragmentActivity.safeUnregisterReceiver(mGetAdditionalObsReceiver, mContext);
+        Cursor c = swapCursor(null);
+        if ((c != null) && (!c.isClosed())) {
             c.close();
         }
     }

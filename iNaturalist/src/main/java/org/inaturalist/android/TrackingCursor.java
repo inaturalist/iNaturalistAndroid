@@ -9,6 +9,7 @@ import android.util.Pair;
 
 import org.tinylog.Logger;
 
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.Date;
@@ -26,11 +27,10 @@ public class TrackingCursor extends SQLiteCursor {
         super(db, driver, editTable, query);
         this.query = query.toString();
         this.dateAdded = new Date();
+        List<TrackingCursor> cursorsToClose = null;
         synchronized (openCursors) {
-            openCursors.add(this);
-
-            if (openCursors.size() > 100) {
-                Logger.tag("TrackingCursor").debug("Open cursors: " + openCursors.size());
+            if (openCursors.size() >= 100) {
+                Logger.tag("TrackingCursor").debug("Open cursors: " + (openCursors.size() + 1));
 
                 Collections.sort(openCursors, new Comparator<TrackingCursor>() {
                     @Override
@@ -39,20 +39,37 @@ public class TrackingCursor extends SQLiteCursor {
                     }
                 });
 
-                List<TrackingCursor> toRemove = new LinkedList();
-                for (int i = 0; i < Math.max(20, openCursors.size() - 100); i++) {
-                    Logger.tag("TrackingCursor").debug("Closing Open Cursor: " + openCursors.get(i).dateAdded + ": " + openCursors.get(i).query);
-                    openCursors.get(i).close();
-                    toRemove.add(openCursors.get(i));
+                int countToClose = Math.min(openCursors.size(), Math.max(20, openCursors.size() - 99));
+                List<TrackingCursor> oldest = openCursors.subList(0, countToClose);
+                cursorsToClose = new ArrayList<>(oldest);
+                oldest.clear();
+            }
+
+            openCursors.add(this);
+        }
+
+        if (cursorsToClose != null) {
+            for (TrackingCursor cursor : cursorsToClose) {
+                Logger.tag("TrackingCursor").debug("Closing Open Cursor: " + cursor.dateAdded + ": " + cursor.query);
+                try {
+                    cursor.close();
+                } catch (Exception e) {
+                    Logger.tag("TrackingCursor").error(e);
                 }
-                openCursors.removeAll(toRemove);
             }
         }
     }
 
+    @Override
     public void close() {
-        synchronized (openCursors) {
-            openCursors.remove(this);
+        try {
+            if (!isClosed()) {
+                super.close();
+            }
+        } finally {
+            synchronized (openCursors) {
+                openCursors.remove(this);
+            }
         }
     }
 
