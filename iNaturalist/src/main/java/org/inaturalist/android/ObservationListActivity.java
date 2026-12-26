@@ -793,6 +793,25 @@ public class ObservationListActivity extends BaseFragmentActivity implements INo
         mSyncRequested = false;
     }
 
+    @Override
+    protected void onDestroy() {
+        if (mObservationsList != null) {
+            mObservationsList.setAdapter(null);
+        }
+        if (mObservationsGrid != null) {
+            mObservationsGrid.setAdapter(null);
+        }
+        if (mObservationListAdapter != null) {
+            mObservationListAdapter.close();
+            mObservationListAdapter = null;
+        }
+        if (mObservationGridAdapter != null) {
+            mObservationGridAdapter.close();
+            mObservationGridAdapter = null;
+        }
+        super.onDestroy();
+    }
+
     private void saveGridState() {
         // Save listview/gridview preferences
         SharedPreferences settings = mApp.getPrefs();
@@ -1145,28 +1164,32 @@ public class ObservationListActivity extends BaseFragmentActivity implements INo
             return;
         }
 
-        if (cursor.getCount() == 0) {
-            return;
-        }
-
-        do {
-            ContentValues cv = new ContentValues();
-            BetterCursor bc = new BetterCursor(cursor);
-
-            Integer obsId = bc.getInt(Observation._ID);
-
-            if (obsId != null) {
-                cv.put(Observation.LAST_COMMENTS_COUNT, bc.getInt(Observation.COMMENTS_COUNT));
-                cv.put(Observation.LAST_IDENTIFICATIONS_COUNT, bc.getInt(Observation.IDENTIFICATIONS_COUNT));
-                // We won't consider this an updated record
-                cv.put(ObservationProvider.DO_NOT_CHANGE_UPDATE_TIME, true);
-                int count = getContentResolver().update(ContentUris.withAppendedId(Observation.CONTENT_URI, obsId), cv, null, null);
-                if (count != 1) {
-                    Logger.tag(TAG).warn("Failed to update observation when marking all observations read");
-                }
+        try {
+            if (cursor.getCount() == 0) {
+                return;
             }
 
-        } while (cursor.moveToNext());
+            do {
+                ContentValues cv = new ContentValues();
+                BetterCursor bc = new BetterCursor(cursor);
+
+                Integer obsId = bc.getInt(Observation._ID);
+
+                if (obsId != null) {
+                    cv.put(Observation.LAST_COMMENTS_COUNT, bc.getInt(Observation.COMMENTS_COUNT));
+                    cv.put(Observation.LAST_IDENTIFICATIONS_COUNT, bc.getInt(Observation.IDENTIFICATIONS_COUNT));
+                    // We won't consider this an updated record
+                    cv.put(ObservationProvider.DO_NOT_CHANGE_UPDATE_TIME, true);
+                    int count = getContentResolver().update(ContentUris.withAppendedId(Observation.CONTENT_URI, obsId), cv, null, null);
+                    if (count != 1) {
+                        Logger.tag(TAG).warn("Failed to update observation when marking all observations read");
+                    }
+                }
+
+            } while (cursor.moveToNext());
+        } finally {
+            cursor.close();
+        }
 
         mObservationListAdapter.refreshCursor();
         mObservationGridAdapter.refreshCursor();
@@ -1528,26 +1551,29 @@ public class ObservationListActivity extends BaseFragmentActivity implements INo
                     conditions += " AND ((id >= " + mApp.getPrefs().getInt("last_downloaded_id", 0) + ")"; // Don't show obs that was downloaded through activity screen, etc. (not "naturally" by user)
                     conditions += " OR (_synced_at IS NULL))";
 
-                    final Cursor cursor = getContentResolver().query(getIntent().getData(), Observation.PROJECTION,
+                    final Cursor listCursor = getContentResolver().query(getIntent().getData(), Observation.PROJECTION,
                             conditions, null, Observation.DEFAULT_SORT_ORDER);
-
-                    if ((mObservationListAdapter != null) && (mObservationListAdapter.getCursor() != null)) {
-                        Cursor oldCursor = mObservationListAdapter.getCursor();
-                        if (!oldCursor.isClosed()) oldCursor.close();
-                    }
-                    if ((mObservationGridAdapter != null) && (mObservationGridAdapter.getCursor() != null)) {
-                        Cursor oldCursor = mObservationGridAdapter.getCursor();
-                        if (!oldCursor.isClosed()) oldCursor.close();
+                    final Cursor gridCursor;
+                    try {
+                        gridCursor = getContentResolver().query(getIntent().getData(), Observation.PROJECTION,
+                                conditions, null, Observation.DEFAULT_SORT_ORDER);
+                    } catch (RuntimeException e) {
+                        if ((listCursor != null) && (!listCursor.isClosed())) {
+                            listCursor.close();
+                        }
+                        throw e;
                     }
 
                     if (mObservationListAdapter != null) {
+                        mObservationsList.setAdapter(null);
                         mObservationListAdapter.close();
                     }
                     if (mObservationGridAdapter != null) {
+                        mObservationsGrid.setAdapter(null);
                         mObservationGridAdapter.close();
                     }
-                    mObservationListAdapter = new ObservationCursorAdapter(ObservationListActivity.this, cursor);
-                    mObservationGridAdapter = new ObservationCursorAdapter(ObservationListActivity.this, cursor, true, mObservationsGrid);
+                    mObservationListAdapter = new ObservationCursorAdapter(ObservationListActivity.this, listCursor);
+                    mObservationGridAdapter = new ObservationCursorAdapter(ObservationListActivity.this, gridCursor, true, mObservationsGrid);
                     mObservationsGrid.setAdapter(mObservationGridAdapter);
                     mObservationsList.setAdapter(mObservationListAdapter);
 

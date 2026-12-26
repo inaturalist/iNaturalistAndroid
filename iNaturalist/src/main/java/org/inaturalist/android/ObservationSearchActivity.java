@@ -74,6 +74,18 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
         BaseFragmentActivity.safeUnregisterReceiver(mSearchResultsReceiver, this);
     }
 
+    @Override
+    protected void onDestroy() {
+        if (mObservationsAdapter instanceof ObservationCursorAdapter) {
+            if (mListView != null) {
+                mListView.setAdapter(null);
+            }
+            ((ObservationCursorAdapter) mObservationsAdapter).close();
+            mObservationsAdapter = null;
+        }
+        super.onDestroy();
+    }
+
  
 
 
@@ -120,19 +132,6 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
         mNoResults = (TextView) findViewById(android.R.id.empty);
         mNoResults.setVisibility(View.GONE);
 
-        String login = mApp.currentUserLogin();
-
-        // Perform a managed query. The Activity will handle closing and requerying the cursor
-        // when needed.
-        String conditions = "(_synced_at IS NULL";
-        if (login != null) {
-            conditions += " OR user_login = '" + login + "'";
-        }
-        conditions += ") AND (is_deleted = 0 OR is_deleted is NULL)"; // Don't show deleted observations
-
-        final Cursor cursor = getContentResolver().query(Observation.CONTENT_URI, Observation.PROJECTION,
-                conditions, null, Observation.DEFAULT_SORT_ORDER);
-
         final EditText autoCompView = (EditText) customView.findViewById(R.id.search_text);
         
         autoCompView.addTextChangedListener(new TextWatcher() {
@@ -149,7 +148,7 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
                 if (!isNetworkAvailable() || !mApp.loggedIn()) {
                     // Offline search (no network or user not logged-in)
                     if ((mObservationsAdapter == null) || !(mObservationsAdapter instanceof ObservationCursorAdapter)) {
-                        mObservationsAdapter = new ObservationCursorAdapter(ObservationSearchActivity.this, cursor);
+                        mObservationsAdapter = new ObservationCursorAdapter(ObservationSearchActivity.this, null);
                         setListAdapter(mObservationsAdapter);
                     }
 
@@ -218,18 +217,21 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
             int obsId = item.optInt("id");
 
             Cursor c = getContentResolver().query(Observation.CONTENT_URI, Observation.PROJECTION, "id = ?", new String[] { String.valueOf(obsId)}, null);
-            if (c.getCount() > 0) {
-                // Observation already found locally - use that copy
-                c.moveToFirst();
-                long internalObsId = c.getLong(c.getColumnIndex(Observation._ID));
-                c.close();
-                Uri uri = ContentUris.withAppendedId(Observation.CONTENT_URI, internalObsId);
-                startActivity(new Intent(Intent.ACTION_VIEW, uri, this, ObservationViewerSlider.class));
+            if (c != null) {
+                try {
+                    if (c.getCount() > 0) {
+                        // Observation already found locally - use that copy
+                        c.moveToFirst();
+                        long internalObsId = c.getLong(c.getColumnIndex(Observation._ID));
+                        Uri uri = ContentUris.withAppendedId(Observation.CONTENT_URI, internalObsId);
+                        startActivity(new Intent(Intent.ACTION_VIEW, uri, this, ObservationViewerSlider.class));
 
-                return;
+                        return;
+                    }
+                } finally {
+                    c.close();
+                }
             }
-
-            c.close();
 
             // Observation hasn't been previously downloaded locally - add it to the local app DB
             Uri newObs = saveObservationLocally(item);
@@ -294,13 +296,18 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
 
                 Cursor c = getContentResolver().query(ProjectField.CONTENT_URI, ProjectField.PROJECTION,
                         "field_id = " + fieldValue.field_id, null, Project.DEFAULT_SORT_ORDER);
-                if (c.getCount() == 0) {
-                    // This observation has a non-project custom field - add it as well
-                    Intent serviceIntent = new Intent(INaturalistService.ACTION_ADD_PROJECT_FIELD, null, this, INaturalistService.class);
-                    serviceIntent.putExtra(INaturalistService.FIELD_ID, fieldValue.field_id);
-                    INaturalistService.callService(this, serviceIntent);
+                if (c != null) {
+                    try {
+                        if (c.getCount() == 0) {
+                            // This observation has a non-project custom field - add it as well
+                            Intent serviceIntent = new Intent(INaturalistService.ACTION_ADD_PROJECT_FIELD, null, this, INaturalistService.class);
+                            serviceIntent.putExtra(INaturalistService.FIELD_ID, fieldValue.field_id);
+                            INaturalistService.callService(this, serviceIntent);
+                        }
+                    } finally {
+                        c.close();
+                    }
                 }
-                c.close();
             }
         }
 
@@ -359,16 +366,21 @@ public class ObservationSearchActivity extends AppCompatActivity implements Adap
                 }
             }
 
-            mObservationsAdapter = new UserObservationAdapter(ObservationSearchActivity.this, results);
+            final ListAdapter previousAdapter = mObservationsAdapter;
+            final UserObservationAdapter onlineAdapter = new UserObservationAdapter(ObservationSearchActivity.this, results);
+            mObservationsAdapter = onlineAdapter;
 
             runOnUiThread(new Runnable() {
                 @Override
                 public void run() {
-                    setListAdapter(mObservationsAdapter);
+                    setListAdapter(onlineAdapter);
+                    if (previousAdapter instanceof ObservationCursorAdapter) {
+                        ((ObservationCursorAdapter) previousAdapter).close();
+                    }
                     mProgress.setVisibility(View.GONE);
                     mListView.setVisibility(View.VISIBLE);
 
-                    if ((mObservationsAdapter.getCount() == 0) && (mCurrentSearchString.length() > 0)) {
+                    if ((onlineAdapter.getCount() == 0) && (mCurrentSearchString.length() > 0)) {
                         mNoResults.setVisibility(View.VISIBLE);
                     } else {
                         mNoResults.setVisibility(View.GONE);
